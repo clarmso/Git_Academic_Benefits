@@ -2,7 +2,7 @@
 
 Many people suggest that you should use version control as part of your scientific workflow.  This is usually quickly followed up by recommendations to learn git and to put your project on GitHub.  Learning and doing all of this for the first time takes a lot of effort. Alongside all of  the recommendations to learn these technologies are horror stories telling how difficult it can be and memes saying that no one really knows what they are doing!  
 
-<a href="https://imgs.xkcd.com/comics/git.png"><img src="https://imgs.xkcd.com/comics/git.png"></img></a>
+<a href="https://xkcd.com/1597/"><img src="https://imgs.xkcd.com/comics/git.png" alt="Git" title="If that doesn't fix it, git.txt contains the phone number of a friend of mine who understands git. Just wait through a few minutes of 'It's really pretty simple, just think of branches as...' and eventually you'll learn the commands that will fix everything."></img></a>
 
 There are a lot of reasons to **not** embrace the git but there are even more to go ahead and do it.  This is an attempt to convince you that it's all going to be worth it alongside a bunch of resources that make it easy to get started and academic papers discussing the issues that version control can help resolve.
 
@@ -99,7 +99,7 @@ There are dozens of ways to distribute your software to someone else.  You could
 
 Each of these methods has a small cognitive load for both recipient and sender.  You need to make sure that you remember to update that .zip file on your website and your user needs to find it. I don't want to talk about the email case, it makes me too sad.  If you and your collaborator are emailing code to each other, please stop. Think of the children! 
 
-<a href="https://xkcd.com/1742/"><img src="https://imgs.xkcd.com/comics/will_it_work.png"></img></a>
+<a href="https://xkcd.com/1742/"><img src="https://imgs.xkcd.com/comics/will_it_work.png" alt="Will It Work" title="'Copy and paste from a random thread on a website' is the hardest to predict, and depends on the specific website, programming language, tone of the description, and current phase of the moon."></img></a>
 
 One great thing about using GitHub is that it is a standardised way of obtaining software.  When someone asks for your code, you send them the URL of the repo.  Assuming that the world is a better place and everyone knows how to use git, you don't need to do anything else since the repo URL is all they need to get your code.  A `git clone` later and they are in business.  
 
