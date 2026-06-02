@@ -185,7 +185,7 @@ It's not just about code.....
 
 The movie below is a visualisation showing how a large H2020 grant proposal called OpenDreamKit was built on GitHub.  Can you guess when the deadline was based on the activity?
 
-<iframe width="560" height="315" src="https://www.youtube.com/embed/kM9zcfRtOqo" frameborder="0" allow="accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+[![Collaborative writing of the OpenDreamKit European proposal](https://img.youtube.com/vi/kM9zcfRtOqo/hqdefault.jpg)](https://www.youtube.com/watch?v=kM9zcfRtOqo)
 
 
 
